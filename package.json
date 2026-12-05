@@ -1,0 +1,13 @@
+{
+  "name": "a-toi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An editorial romantic frontend, with a blooming rose and a love poem.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check dist/app.js && node --check dist/rose.js && node --check dist/music.js && node --check dist/website.js"
+  }
+}
